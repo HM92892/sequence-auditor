@@ -1,0 +1,41 @@
+Email 1: Subject: Quick question about your pipeline
+
+Hi {{first_name}},
+
+I noticed your team at {{company}} recently expanded the SDR org. When teams scale that fast, outbound sequencing usually becomes a bottleneck.
+
+We help sales teams like yours build sequences that actually get replies. Worth a 15-min chat?
+
+Best,
+Alex
+
+LinkedIn Connection Request: Hi {{first_name}}, saw your team is growing fast at {{company}} — would love to connect and share a few ideas on scaling outbound.
+
+Email 2:
+Subject: Following up
+
+Hi {{first_name}},
+
+Just bumping this to the top of your inbox. I know things move fast when you're scaling.
+
+Happy to share what's worked for similar teams — just say the word.
+
+Cheers,
+Alex
+
+Call Script: Hi {{first_name}}, this is Alex from SequenceAI. I sent you a couple emails about helping your SDR team scale outbound — wanted to see if you had a few minutes to chat about what's working and where we might help. Got a quick minute?
+
+LinkedIn DM: Hey {{first_name}}, thanks for connecting! I mentioned in my emails that we help scaling SDR teams build better sequences. Would love to hear what your team is working with today. Open to a quick chat this week?
+
+Follow-Up Email 1: Subject: Last touch
+
+Hi {{first_name}},
+
+I don't want to be a pest — just wanted to leave the door open. If outbound sequencing ever becomes a priority, I'd love to help.
+
+No hard feelings either way. Wishing you and the {{company}} team all the best.
+
+Best,
+Alex
+
+Voicemail Script: Hey {{first_name}}, it's Alex from SequenceAI. I've reached out a couple times about helping your SDR team with outbound. Totally understand if the timing isn't right — just wanted to leave my info in case it ever makes sense to chat. Have a great day!
